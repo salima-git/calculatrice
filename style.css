@@ -1,0 +1,32 @@
+body{
+   background-image:url(123.jpg);
+ 
+
+}
+.calculatrice{
+    min-height: 200px;
+  width: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  margin: 0 auto; 
+  border: 2px solid rgb(0, 140, 255);
+  border-radius: 20px 20px 20px 20px;
+  padding: 15px;
+    
+
+}
+button{
+    margin: 20px;
+    font-size: 70px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: rgb(101, 101, 142);
+    color: chartreuse;
+    cursor: pointer;
+    
+    
+}
+input{
+    font-size: 40px;
+    margin: 0 auto;
+    border-radius: 10px;
+}
